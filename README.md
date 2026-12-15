@@ -6,4 +6,4 @@ A single-page, Polaroid-style memory wall with nine distinct mini-games. Complet
 
 Open `index.html` in a modern browser. The video is stored as 26 binary parts under `photos/` and assembled in the browser after unlocking.
 
-The original video is retained locally at `photos/our-movie.mov`.
+The 26 `photos/movie-part-XX.bin` files are segments of the original video. After all nine games, the page combines those segments in the browser and plays the video.
